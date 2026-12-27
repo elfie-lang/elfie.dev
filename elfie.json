@@ -1,24 +1,12 @@
 {
   "name": "elfie.dev",
   "dependencies": {
-    "bun": {
-      "root": "vendor/bun"
-    },
-    "http": {
-      "root": "vendor/http"
-    },
-    "nextjs": {
-      "root": "vendor/nextjs"
-    },
-    "platforms": {
-      "root": "vendor/platforms"
-    },
-    "react": {
-      "root": "vendor/react"
-    },
-    "typescript": {
-      "root": "vendor/typescript"
-    }
+    "bun": "./vendor/bun",
+    "http": "./vendor/http",
+    "nextjs": "./vendor/nextjs",
+    "platforms": "./vendor/platforms",
+    "react": "./vendor/react",
+    "typescript": "./vendor/typescript"
   },
   "compiler": "scripts/compile-unit.sh",
   "verifier": "scripts/verify-unit.sh"
